@@ -1,0 +1,6 @@
+{
+  "name": "FloodRelief AI",
+  "description": "Intelligent Flood Relief Camp and Supply Distribution System for 5-day disaster relief planning, conflict resolution, deterministic validation, and token-traced AI message extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

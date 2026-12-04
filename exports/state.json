@@ -1,0 +1,197 @@
+{
+  "runId": "RUN-291262",
+  "sourceFilename": "sample_pack.txt",
+  "modelName": "gemini-3.1-flash-lite",
+  "modelJustification": "gemini-3.1-flash-lite is selected from the approved small-model list for fast, low-token structured extraction of bilingual (English + Roman Urdu) operational messages, while all arithmetic and constraint validation run deterministically in code.",
+  "lastRunDurationMs": 12,
+  "messages": [
+    {
+      "id": "MSG-001",
+      "index": 1,
+      "rawText": "1. District Relief Office, email, 14 Nov: \"Three camps are open: Govt Girls School holds 250 people, Community Hall holds 200, and the BHU grounds hold 150. Each camp must keep a separate section for women and children, who are about 70% of those displaced. Official count so far: 96 families, about 5 people per family.\"",
+      "contentHash": "5cba0fef4a1d22f95a9484f021815a585266efc219f66f83bef23eb25f078756",
+      "parsedSenderHint": "District Relief Office,",
+      "parsedDateHint": "14 Nov",
+      "parsedChannelHint": "email",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-002",
+      "index": 2,
+      "rawText": "2. NGO Director, email, 14 Nov: \"The operation runs 5 days, 20 to 24 Nov. A family ration is 3 kg per day. Where two family counts disagree, plan on the higher one. Money must not move between donor funds.\"",
+      "contentHash": "0b2087ba344733ad38a60f3ac23daaef5844f5511c4bdeed491ff285cdbaaf17",
+      "parsedSenderHint": "NGO Director,",
+      "parsedDateHint": "14 Nov",
+      "parsedChannelHint": "email",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-003",
+      "index": 3,
+      "rawText": "3. Noor Welfare Trust, email, 15 Nov: \"We commit Rs 900,000 for food only. Rs 500,000 will be released on 20 Nov and Rs 400,000 on 24 Nov.\"",
+      "contentHash": "36d35d8565bb61dd9b039c21f7b6d080e61b591aab39c95b3db0cb30344067fb",
+      "parsedSenderHint": "Noor Welfare Trust,",
+      "parsedDateHint": "15 Nov",
+      "parsedChannelHint": "email",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-004",
+      "index": 4,
+      "rawText": "4. Finance, email, 15 Nov: \"Medical fund Rs 300,000, medical use only. Shelter and transport fund Rs 450,000, for those two only. Bedding kit Rs 2,500 per family. Medicine pack Rs 350 per person.\"",
+      "contentHash": "d25bf026eba2dcd68f33b9d3213b0a23f70501e8a58c56e2ed69b24ee215aa2a",
+      "parsedSenderHint": "Finance,",
+      "parsedDateHint": "15 Nov",
+      "parsedChannelHint": "email",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-005",
+      "index": 5,
+      "rawText": "5. Ration supplier, WhatsApp, 10 Nov: \"Ration pack Rs 220 per kg.\"",
+      "contentHash": "1251de2b10b9087653833df482d6c9247363163787d6766c4793836afc847f2d",
+      "parsedSenderHint": "Ration supplier,",
+      "parsedDateHint": "10 Nov",
+      "parsedChannelHint": "WhatsApp",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-006",
+      "index": 6,
+      "rawText": "6. Ration supplier, WhatsApp, 16 Nov: \"Salam! Ration ka naya rate Rs 260 per kg hai. Delivery free hai. Purana rate khatam.\"",
+      "contentHash": "bfa886146502e4eabc478f6107e39cf6802e2f137d9b90e7ab82f03e5da1d172",
+      "parsedSenderHint": "Ration supplier,",
+      "parsedDateHint": "16 Nov",
+      "parsedChannelHint": "WhatsApp",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-007",
+      "index": 7,
+      "rawText": "7. Transport coordinator, email, 15 Nov: \"Fleet: two trucks carrying 1,000 kg each at Rs 18,000 per trip; one 4x4 pickup carrying 600 kg at Rs 8,000 per trip; one van with generator and cold box carrying 300 kg at Rs 10,000 per trip.\"",
+      "contentHash": "41f65df283ee31a29974403fc97e42a01322eb165b5c8d660cc3e299847cb194",
+      "parsedSenderHint": "Transport coordinator,",
+      "parsedDateHint": "15 Nov",
+      "parsedChannelHint": "email",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-008",
+      "index": 8,
+      "rawText": "8. Driver, WhatsApp, 16 Nov: \"Bhai, Dhok Bridge ke baad wali sarak band hai, pani bohat hai. BHU grounds sirf pickup se pohanch sakte hain. Trucks bridge ke is paar tak hi jayenge.\"",
+      "contentHash": "172247fc68be0316ee08a849cb66cd60e48950c24b9f04d20cb8ad59ce235277",
+      "parsedSenderHint": "Driver,",
+      "parsedDateHint": "16 Nov",
+      "parsedChannelHint": "WhatsApp",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-009",
+      "index": 9,
+      "rawText": "9. Medical volunteer, WhatsApp, 16 Nov: \"Dr Sana can be at the camps only until 6 pm each day. Vaccines and insulin must stay in a cold box with power for the whole trip.\"",
+      "contentHash": "96a9be0260bd4559f1aea7a2d4d00771bb7cee87b56477aee028bd81ede36543",
+      "parsedSenderHint": "Medical volunteer,",
+      "parsedDateHint": "16 Nov",
+      "parsedChannelHint": "WhatsApp",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-010",
+      "index": 10,
+      "rawText": "10. Volunteer coordinator, email, 16 Nov: \"24 volunteers confirmed. Nobody works more than 8 hours a day. Camps run 8 am to 8 pm in two 6-hour shifts, and each camp needs at least 4 volunteers per shift.\"",
+      "contentHash": "b46a8a7b4c7766fbefa30942d38f24d13c483742b6109e4c12197da3726d1f79",
+      "parsedSenderHint": "Volunteer coordinator,",
+      "parsedDateHint": "16 Nov",
+      "parsedChannelHint": "email",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-011",
+      "index": 11,
+      "rawText": "11. Village contact, WhatsApp, 17 Nov: \"Dhok gaon se 112 families camps mein aa chuki hain. Sarkari list mein 96 hain, lekin maine khud ginti ki hai.\"",
+      "contentHash": "ac2320728cbd8eb8ef6d29e95a0479e36eeb271a1fac4279514033faee127cb0",
+      "parsedSenderHint": "Village contact,",
+      "parsedDateHint": "17 Nov",
+      "parsedChannelHint": "WhatsApp",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    },
+    {
+      "id": "MSG-012",
+      "index": 12,
+      "rawText": "12. TV news crew, WhatsApp, 17 Nov: \"Can we film inside the School camp tomorrow for a story?\"",
+      "contentHash": "58b9d36f2bda75786e8f163540ad8ea0b646489e35f4670f63e1232d53a4589b",
+      "parsedSenderHint": "TV news crew,",
+      "parsedDateHint": "17 Nov",
+      "parsedChannelHint": "WhatsApp",
+      "receivedAt": "2026-12-04T09:11:18.377Z",
+      "phase": "initial",
+      "updateNumber": null
+    }
+  ],
+  "extractedMessages": [],
+  "originalFacts": [],
+  "acceptedFacts": [],
+  "supersededFacts": [],
+  "rejectedProposals": [],
+  "plan": null,
+  "traces": [
+    {
+      "callNumber": 1,
+      "timestamp": "2026-12-04T09:11:18.386Z",
+      "phase": "initial_run",
+      "updateIndex": null,
+      "model": "gemini-3.1-flash-lite",
+      "areaTag": "reading",
+      "input": "Extract structured facts from these messages:\n\n[MSG-001] 1. District Relief Office, email, 14 Nov: \"Three camps are open: Govt Girls School holds 250 people, Community Hall holds 200, and the BHU grounds hold 150. Each camp must keep a separate section for women and children, who are about 70% of those displaced. Official count so far: 96 families, about 5 people per family.\"\n\n[MSG-002] 2. NGO Director, email, 14 Nov: \"The operation runs 5 days, 20 to 24 Nov. A family ration is 3 kg per day. Where two family counts disagree, plan on the higher one. Money must not move between donor funds.\"\n\n[MSG-003] 3. Noor Welfare Trust, email, 15 Nov: \"We commit Rs 900,000 for food only. Rs 500,000 will be released on 20 Nov and Rs 400,000 on 24 Nov.\"\n\n[MSG-004] 4. Finance, email, 15 Nov: \"Medical fund Rs 300,000, medical use only. Shelter and transport fund Rs 450,000, for those two only. Bedding kit Rs 2,500 per family. Medicine pack Rs 350 per person.\"\n\n[MSG-005] 5. Ration supplier, WhatsApp, 10 Nov: \"Ration pack Rs 220 per kg.\"\n\n[MSG-006] 6. Ration supplier, WhatsApp, 16 Nov: \"Salam! Ration ka naya rate Rs 260 per kg hai. Delivery free hai. Purana rate khatam.\"\n\n[MSG-007] 7. Transport coordinator, email, 15 Nov: \"Fleet: two trucks carrying 1,000 kg each at Rs 18,000 per trip; one 4x4 pickup carrying 600 kg at Rs 8,000 per trip; one van with generator and cold box carrying 300 kg at Rs 10,000 per trip.\"\n\n[MSG-008] 8. Driver, WhatsApp, 16 Nov: \"Bhai, Dhok Bridge ke baad wali sarak band hai, pani bohat hai. BHU grounds sirf pickup se pohanch sakte hain. Trucks bridge ke is paar tak hi jayenge.\"\n\n[MSG-009] 9. Medical volunteer, WhatsApp, 16 Nov: \"Dr Sana can be at the camps only until 6 pm each day. Vaccines and insulin must stay in a cold box with power for the whole trip.\"\n\n[MSG-010] 10. Volunteer coordinator, email, 16 Nov: \"24 volunteers confirmed. Nobody works more than 8 hours a day. Camps run 8 am to 8 pm in two 6-hour shifts, and each camp needs at least 4 volunteers per shift.\"\n\n[MSG-011] 11. Village contact, WhatsApp, 17 Nov: \"Dhok gaon se 112 families camps mein aa chuki hain. Sarkari list mein 96 hain, lekin maine khud ginti ki hai.\"\n\n[MSG-012] 12. TV news crew, WhatsApp, 17 Nov: \"Can we film inside the School camp tomorrow for a story?\"",
+      "output": "",
+      "usageMetadataAvailable": false,
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "latencyMs": 0,
+      "status": "error",
+      "errorMessage": "GEMINI_API_KEY is not configured in environment secrets. Configure GEMINI_API_KEY in Settings > Secrets."
+    }
+  ],
+  "updates": [],
+  "tokenSummary": {
+    "initialRun": {
+      "callCount": 1,
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "usageMetadataComplete": false
+    },
+    "updates": [],
+    "grandTotal": {
+      "callCount": 1,
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "usageMetadataComplete": false
+    }
+  },
+  "lastError": "GEMINI_API_KEY is not configured in environment secrets. Configure GEMINI_API_KEY in Settings > Secrets."
+}
